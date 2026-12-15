@@ -21,6 +21,7 @@
 | [사례 3. 과금 체계와 라이선스 단위](cases/03-billing-and-license.md) | VRAM 기반 과금안과 시장 가격 비교로 결정을 받치다 |
 | [사례 4. 기술 조사로 시장 전략을 받치다](cases/04-tech-research.md) | 오픈소스 라이선스 전수 조사, GPU 모니터링 지표 조사 |
 | [사례 5. 고객의 언어로 설명하기](cases/05-customer-language.md) | 프리세일즈와 고객 미팅 |
+| [사례 6. 플랫폼 안의 코드 에이전트를 만들고 다듬다](cases/06-building-the-code-agent.md) | 에이전트 로직과 하네스, 직접 쓰며 고친 것 |
 | [부록. 바이브코딩 히스토리 (2026.2 ~ 10)](history/vibe-coding-history.md) | 프로토타입부터 품질 하네스까지, 월별로 무엇이 바뀌었는지 |
 
 ## 걸어온 길
