@@ -1,7 +1,7 @@
-# 오경환
+# Product Owner · Problem Solver · 오경환
 
-**시장을 읽고, 고객의 언어로 풀어내는 Problem Solver**
-시장 전략 · 제품 전략 · AI 인프라 / LLMOps Product Owner
+시장을 읽고, 고객의 언어로 풀어냅니다.  
+시장 전략 · 제품 전략 · AI 인프라 / LLMOps
 
 컨설팅과 리서치에서 시작해 IT 제품 전략으로 옮겨 온 11년 차입니다. 지금은 기업용 LLMOps 플랫폼, 이 저장소에서 'AI 플랫폼 솔루션'이라 부르는 제품의 PO를 맡고 있습니다.
 
