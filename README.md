@@ -22,7 +22,7 @@ AI 플랫폼이 필요한지 먼저 따졌고, 답이 나온 뒤 직접 만들�
 | [사례 3. 과금 체계와 라이선스 단위](cases/03-billing-and-license.md) | VRAM 기반 과금안과 시장 가격 비교로 결정을 받치다 |
 | [사례 4. 기술 조사로 시장 전략을 받치다](cases/04-tech-research.md) | AI 플랫폼의 필요성 검증, 오픈소스 라이선스와 GPU 지표 전수 조사, 국산 NPU |
 | [사례 5. 고객의 언어로 설명하기](cases/05-customer-language.md) | 프리세일즈와 고객 미팅, 회사 간 기술 조율, 초빙 강연 |
-| [사례 6. 플랫폼 안의 코드 에이전트를 만들고 다듬다](cases/06-building-the-code-agent.md) | 에이전트 로직과 하네스, 자기개선 평가, 직접 쓰며 고친 것 |
+| [사례 6. 플랫폼 안의 코드 에이전트를 만들고 다듬다](cases/06-building-the-code-agent.md) | 에이전트 로직과 하네스, 세션 간 기억 평가, 직접 쓰며 고친 것 |
 | [사례 7. AI가 지킬 기준을 정하다](cases/07-ai-governance.md) | 모델 배포 기준, 에이전트 권한, 감사 로그, MCP 인증, 금융권 고객에게 제시한 절차 |
 | [사례 8. GPU를 아껴 쓰는 기술을 기획하고 구현하다](cases/08-gpu-technology.md) | GPU 작업 큐와 노드 안 PD 분리를 쉬운 말로 |
 | [부록. 바이브코딩 히스토리 (2026.2 ~ 10)](history/vibe-coding-history.md) | 프로토타입부터 품질 하네스까지, 월별로 무엇이 바뀌었는지 |
