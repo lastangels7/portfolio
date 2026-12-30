@@ -276,7 +276,7 @@ ko:{
  dep:{a:["에이전트가 이어 가는 구간",["데이터셋 적용","LoRA 튜닝","테스트","모델 등록"],"통과 기준은 사람이 정합니다."],m:["사람이 정하는 지점","배포 결정","보는 것: 튜닝 결과, 품질 평가 점수"],s:["배포 뒤","서빙","보는 것: 성능, 지연 시간"]},
  rulesH:"누가 들어오고 무엇을 남길지도 정했습니다",
  rulesL:'플랫폼에 들어오는 문과, 플랫폼이 남기는 기록의 기준입니다. 자세한 내용은 <a href="https://github.com/lastangels7/portfolio/blob/main/cases/07-ai-governance.md">사례 7</a>에 있습니다.',
- door:{h:"MCP 인증: 길은 둘, 판정은 한 곳",i:["내부 에이전트","전용 토큰","지금 열려 있음"],o:["외부 시스템","API 키","아직 열지 않음"],p:"단일 판정 지점",t:"플랫폼 MCP 서버",c:"외부 키의 권한은 발급한 사람의 현재 역할을 넘지 못합니다."},
+ door:{h:"MCP 인증 설계: 길은 둘, 판정은 한 곳",i:["내부 에이전트","전용 토큰"],o:["외부 시스템","API 키"],p:"단일 판정 지점",t:"플랫폼 MCP 서버",c:"외부 키의 권한은 발급한 사람의 현재 역할을 넘지 못합니다."},
  rec:{h:"기록: 감사와 성능을 나눴습니다",r:"플랫폼에서 생기는 기록",a:"감사로 남길 기록",l:["계정","워크스페이스","배포","시스템"],p:"성능 지표로 볼 기록",q:"감사 로그와 섞지 않습니다.",c:"무엇을 감사로 보고 무엇을 성능으로 볼지 기준을 정하고, 감사 로그의 범위를 네 범주로 지정했습니다."},
  nav7:"GPU 기술",
  techH:"GPU를 더 사는 대신 아껴 쓰는 방법을 찾았습니다",
@@ -313,7 +313,7 @@ ko:{
   ["학습 · 평가","무거운 연산은 플랫폼 작업으로 맡깁니다",0],
   ["기준 확인","사용자가 정한 테스트 기준으로 판단합니다",1],
   ["등록","튜닝한 가중치를 모델로 등록하고 패키징합니다",0],
-  ["서빙","배포하고 API로 엽니다. 쓰지 않으면 줄입니다",0],
+  ["서빙","배포하고 API로 엽니다",0],
   ["관측","성능, 지연, 자원 사용을 지켜봅니다",0]],
  layers:[
   ["사용자 접점","",["웹 콘솔","개발환경 + 코드 에이전트","모델 API"]],
@@ -369,7 +369,7 @@ en:{
  dep:{a:["Carried by the agent",["Apply dataset","LoRA tuning","Test","Register model"],"People set the pass criteria."],m:["Decided by a person","Deploy or not","Looks at: tuning results, quality scores"],s:["After deployment","Serving","Looks at: performance, latency"]},
  rulesH:"Who may enter and what is recorded were decided too",
  rulesL:'These are the rules for who enters the platform and what the platform records. Details are in <a href="https://github.com/lastangels7/portfolio/blob/main/cases/07-ai-governance.md">case 7</a> (in Korean).',
- door:{h:"MCP authentication: two ways in, one point of judgment",i:["Internal agents","Dedicated token","Open now"],o:["External systems","API key","Not open yet"],p:"Single decision point",t:"Platform MCP server",c:"An external key can never exceed the current role of the person who issued it."},
+ door:{h:"MCP authentication design: two ways in, one point of judgment",i:["Internal agents","Dedicated token"],o:["External systems","API key"],p:"Single decision point",t:"Platform MCP server",c:"An external key can never exceed the current role of the person who issued it."},
  rec:{h:"Records: audit kept apart from performance",r:"Records the platform produces",a:"Kept for audit",l:["Accounts","Workspaces","Deployments","System"],p:"Read as performance",q:"Never mixed into audit logs.",c:"I set the criteria for what counts as audit and what counts as performance, and scoped audit logs to four categories."},
  nav7:"GPU technology",
  techH:"Getting more from the GPUs we have, instead of buying more",
@@ -406,7 +406,7 @@ en:{
   ["Train · Evaluate","Hands heavy compute to platform jobs",0],
   ["Check criteria","Judged against test criteria the user sets",1],
   ["Register","Registers tuned weights as a model and packages it",0],
-  ["Serve","Deploys the model and opens it as an API. Scales it down when unused",0],
+  ["Serve","Deploys the model and opens it as an API",0],
   ["Monitor","Watches performance, latency and resource use",0]],
  layers:[
   ["User touchpoints","",["Web console","Development environment + code agent","Model API"]],
@@ -461,7 +461,7 @@ const render=lang=>{
  $('fTest').innerHTML=`<h3>${t.te.h}</h3><div class="cols">${[0,5,46,68,64].map(v=>`<div><b>${v}%</b><u style="height:${v*1.15}%"></u></div>`).join('')}</div><div class="mon">${t.te.m.map(m=>`<span>${m}</span>`).join('')}</div><figcaption class="cap">${t.te.c}</figcaption>`;
  const d=t.dep,go='<div class="go" aria-hidden="true">→</div>';
  $('dep').innerHTML=`<div class="z auto"><small>${d.a[0]}</small><div class="run">${d.a[1].map(x=>`<span>${x}</span>`).join('<i>→</i>')}</div><p>${d.a[2]}</p></div>${go}<div class="z man"><small>${d.m[0]}</small><b>${d.m[1]}</b><p>${d.m[2]}</p></div>${go}<div class="z"><small>${d.s[0]}</small><b>${d.s[1]}</b><p>${d.s[2]}</p></div>`;
- const o=t.door,e=(a,c)=>`<div class="e ${c}"><b>${a[0]}</b><span>${a[1]}</span><em>${a[2]}</em></div>`;
+ const o=t.door,e=(a,c)=>`<div class="e ${c}"><b>${a[0]}</b><span>${a[1]}</span></div>`;
  $('fDoor').innerHTML=`<h3>${o.h}</h3><div class="door"><div class="in">${e(o.i,'')}${e(o.o,'off')}</div>${go}<div class="j"><div class="pt">${o.p}</div><span aria-hidden="true">↓</span><div>${o.t}</div></div></div><figcaption class="cap">${o.c}</figcaption>`;
  const q=t.rec;
  $('fRec').innerHTML=`<h3>${q.h}</h3><div class="rec"><div>${q.r}</div><div class="s"><div><b>${q.a}</b><div class="boxes">${q.l.map(x=>`<span>${x}</span>`).join('')}</div></div><div><b>${q.p}</b><p>${q.q}</p></div></div></div><figcaption class="cap">${q.c}</figcaption>`;
